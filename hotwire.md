@@ -3,8 +3,9 @@ _Escrito por: Luis Alejandro Cruz Ordóñez._
 _Dominio público._
 
 Para comenzar a usar Hotwire y Turbo en la aplicación se deben seguir los siguientes pasos:
-Agregar la gema al archivo Gemfile gem “hotwire-rails”
-Instalar hotwire con el comando bin/rails hotwire:install
+
+1. Agregar la gema al archivo `Gemfile` la línea `gem “hotwire-rails”`
+2. Instalar hotwire con la orden `bin/rails hotwire:install`
 
 Este documento presenta la investigación realizada sobre hotwire y una guía de ejemplo para aplicar la investigación en sivel2. La guía se presenta un ejemplo de cómo hotwire está siendo utilizado para optimizar los formularios, se está probando como una alternativa de cocoon  para los formularios anidados para evitar al máximo el uso de javascript, mejorar la experiencia de usuario al editar, agregar o eliminar registros, y buscar que carguen sólo partes específicas de la página gracias a turbo. 
 
