@@ -26,3 +26,9 @@ Usar hotwire para agregar un listado de asistentes al reconocimiento de cadáver
 
 ### Primer prototipo
 Para el primer prototipo el usuario puede en el formulario agregar dinámicamente cada asistente, sin que se redirija las páginas o se cargue la página entera. Además cada registro se podrá crear, editar/actualizar y eliminar. El formulario de crear y editar debe ser dinámico.
+
+### Lo clásico de dos modelos asociados
+1. Creación de tabla
+Creamos una nueva tabla apo214_asisreconocimiento, que tiene campos para una persona de sip y además una organización. Creamos llaves foráneas para relacionar esta tabla con lugarpreliminar:
+![Captura de pantalla de 2021-03-08 23-59-39](https://user-images.githubusercontent.com/12545631/110420909-67b90700-806a-11eb-8cd9-efdd6d64162f.png)
+2. 
