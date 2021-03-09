@@ -36,7 +36,9 @@ Creamos el modelo en motor y aplicación con las relaciones correspondientes:
 para app/models/apo214/asisreconocimiento.rb:
 
 ![Captura de pantalla de 2021-03-09 00-01-33](https://user-images.githubusercontent.com/12545631/110421033-a64ec180-806a-11eb-93b9-ec7e26c0580f.png)
+
 para lib/apo214/concerns/models/asisreconocimiento.rb:
+
 ![Captura de pantalla de 2021-03-09 00-02-42](https://user-images.githubusercontent.com/12545631/110421100-cf6f5200-806a-11eb-977a-ba4d870bf8eb.png)
 3. Relación en Lugarpreliminar
 En lib/apo214/concerns/models/lugarpreliminar.rb:
