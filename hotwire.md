@@ -1,6 +1,5 @@
 # Hotwire Rails
-_Escrito por: Luis ALejandro Cruz Ordóñez._
-
+_Escrito por: Luis Alejandro Cruz Ordóñez._
 _Dominio público._
 
 Para comenzar a usar Hotwire y Turbo en la aplicación se deben seguir los siguientes pasos:
