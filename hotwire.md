@@ -1,6 +1,8 @@
 # Hotwire Rails
-Escrito por: Luis ALejandro Cruz Ordóñez
-Dominio público
+_Escrito por: Luis ALejandro Cruz Ordóñez._
+
+_Dominio público._
+
 Para comenzar a usar Hotwire y Turbo en la aplicación se deben seguir los siguientes pasos:
 Agregar la gema al archivo Gemfile gem “hotwire-rails”
 Instalar hotwire con el comando bin/rails hotwire:install
